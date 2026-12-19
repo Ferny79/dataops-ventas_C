@@ -1,0 +1,6 @@
+# Datos y salidas que genera el pipeline en cada ejecucion
+data/raw/*.csv
+data/staging/
+output/
+__pycache__/
+*.pyc
